@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+
+  /* Surface colors - shifted to green-tinted neutrals */
+  --color-surface: #f5faf7;
+  --color-surface-bright: #f5faf7;
+  --color-surface-container-low: #eff5f1;
+  --color-surface-container-high: #e2ebe5;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #e8f0eb;
+  --color-surface-container-highest: #dce5df;
+  --color-surface-variant: #dce5df;
+  --color-surface-dim: #d4ddd7;
+  --color-surface-tint: #2e7d5b;
+
+  /* Primary - green tones */
+  --color-primary: #0d6e3f;
+  --color-primary-container: #0f8a4f;
+  --color-primary-fixed: #c8f7d9;
+  --color-primary-fixed-dim: #7ce8a8;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #7ce8a8;
+  --color-on-primary-fixed: #00391c;
+  --color-on-primary-fixed-variant: #0d6e3f;
+
+  /* Secondary - teal tones */
+  --color-secondary: #006c49;
+  --color-secondary-container: #6cf8bb;
+  --color-secondary-fixed: #6ffbbe;
+  --color-secondary-fixed-dim: #4edea3;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #00714d;
+  --color-on-secondary-fixed: #002113;
+  --color-on-secondary-fixed-variant: #005236;
+
+  /* Tertiary - amber/warm accent */
+  --color-tertiary: #7a5900;
+  --color-tertiary-container: #a67c00;
+  --color-tertiary-fixed: #ffdea6;
+  --color-tertiary-fixed-dim: #f0c265;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #f0c265;
+  --color-on-tertiary-fixed: #261a00;
+  --color-on-tertiary-fixed-variant: #5c4200;
+
+  /* Outline */
+  --color-outline: #6f7973;
+  --color-outline-variant: #bec9c1;
+
+  /* On surface */
+  --color-on-surface: #191c1a;
+  --color-on-surface-variant: #404943;
+  --color-on-background: #191c1a;
+
+  /* Inverse */
+  --color-inverse-surface: #2d312e;
+  --color-inverse-on-surface: #eff1ed;
+  --color-inverse-primary: #7ce8a8;
+
+  /* Background */
+  --color-background: #f5faf7;
+
+  /* Error */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* Accent greens */
+  --color-green-accent: #10b981;
+  --color-green-accent-hover: #059669;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-surface);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+.material-symbols-outlined.filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #c8d6ce;
+  border-radius: 10px;
+}
